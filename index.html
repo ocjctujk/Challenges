@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timer</title>
+    <style>
+      h1 {
+        color: purple;
+      }
+      input {
+        padding: 16px;
+        width: 150px;
+        margin: 8px;
+      }
+      button {
+        margin: 10px;
+        padding: 10px;
+        background-color: pink;
+        width: 250px;
+      }
+      #timerDisplay {
+        font-size: 40px;
+        color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Timer</h1>
+
+    <input min="0" max="12" id="hour" type="number" placeholder="HH" />
+    <input min="0" max="60" id="minute" type="number" placeholder="MM" />
+    <input min="0" max="60" id="seconds" type="number" placeholder="SS" />
+    <br />
+    <button id="startBtn">Start</button>
+    <button id="resetBtn">Reset</button>
+    <div id="timerDisplay">00:00:00</div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
